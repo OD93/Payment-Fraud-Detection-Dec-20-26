@@ -146,3 +146,5 @@ The project demonstrates an end-to-end machine learning workflow for credit card
 **Key Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, SHAP and Joblib.
 
 **Note:** The reported results are from a validation dataset used during model development and comparison. They should not be interpreted as independent test-set or production performance. Notebook 11 is a planned extension, not a completed part of the current workflow.
+
+**Note on Project Files:** Some large files, including the original dataset, processed datasets, intermediate model files and serialized artifacts, have been excluded from this repository due to GitHub file-size limitations. The notebooks, methodology, evaluation reports and selected visualizations are provided to demonstrate the complete machine learning workflow. These files can be reproduced by running the notebooks in sequence using the original dataset.
