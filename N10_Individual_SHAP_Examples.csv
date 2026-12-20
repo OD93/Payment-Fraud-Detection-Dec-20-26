@@ -1,0 +1,4 @@
+Validation Row,Actual,Predicted,Fraud Score,Result
+71603,Fraud,Fraud,0.8961,True Positive
+62081,Non-Fraud,Fraud,0.8773,False Positive
+9731,Fraud,Non-Fraud,0.726,False Negative
